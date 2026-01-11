@@ -1,0 +1,729 @@
+Using pre-set license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.62f2c1 (92e6e6be66dc) revision 9627366'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 16064 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+D:\游戏\2022.3.62f2c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker16
+-projectPath
+D:/BaiduNetdiskDownload/【VR抓金币】源文件+程序+视频/【VR抓金币】源文件+程序+视频/VRproject【源文件】
+-logFile
+Logs/AssetImportWorker16.log
+-srvPort
+54246
+Successfully changed project path to: D:/BaiduNetdiskDownload/【VR抓金币】源文件+程序+视频/【VR抓金币】源文件+程序+视频/VRproject【源文件】
+D:/BaiduNetdiskDownload/【VR抓金币】源文件+程序+视频/【VR抓金币】源文件+程序+视频/VRproject【源文件】
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [93356]  Target information:
+
+Player connection [93356]  * "[IP] 192.168.238.173 [Port] 0 [Flags] 2 [Guid] 2721300777 [EditorId] 2721300777 [Version] 1048832 [Id] WindowsEditor(7,tete) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [93356] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [93356] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+Refreshing native plugins compatible for Editor in 28.78 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f2c1 (92e6e6be66dc)
+[Subsystems] Discovering subsystems at path D:/游戏/2022.3.62f2c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/BaiduNetdiskDownload/【VR抓金币】源文件+程序+视频/【VR抓金币】源文件+程序+视频/VRproject【源文件】/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:   NVIDIA
+    VRAM:     7957 MB
+    Driver:   32.0.15.8157
+Initialize mono
+Mono path[0] = 'D:/游戏/2022.3.62f2c1/Editor/Data/Managed'
+Mono path[1] = 'D:/游戏/2022.3.62f2c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/游戏/2022.3.62f2c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56660
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/游戏/2022.3.62f2c1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: D:/游戏/2022.3.62f2c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006452 seconds.
+- Loaded All Assemblies, in  0.607 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 701 ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.937 seconds
+Domain Reload Profiling: 1543ms
+	BeginReloadAssembly (389ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (139ms)
+		LoadAssemblies (391ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (135ms)
+			TypeCache.Refresh (133ms)
+				TypeCache.ScanAssembly (121ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (937ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (901ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (767ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (83ms)
+			ProcessInitializeOnLoadMethodAttributes (46ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.635 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.622 seconds
+Domain Reload Profiling: 1256ms
+	BeginReloadAssembly (261ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (28ms)
+	LoadAllAssembliesAndSetupDomain (308ms)
+		LoadAssemblies (412ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (103ms)
+			TypeCache.Refresh (87ms)
+				TypeCache.ScanAssembly (74ms)
+			ScanForSourceGeneratedMonoScriptInfo (12ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (622ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (506ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (392ms)
+			ProcessInitializeOnLoadMethodAttributes (55ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
+Refreshing native plugins compatible for Editor in 16.31 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2872 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 62 unused Assets / (76.9 KB). Loaded Objects now: 3344.
+Memory consumption went from 116.7 MB to 116.6 MB.
+Total: 3.954300 ms (FindLiveObjects: 0.227400 ms CreateObjectMapping: 0.048000 ms MarkObjects: 3.539700 ms  DeleteObjects: 0.138400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CFXR_UpgradeCheck.cs: ecbc382cf7f886ae36ac82906454b189 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.509 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.935 seconds
+Domain Reload Profiling: 1444ms
+	BeginReloadAssembly (218ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (35ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (237ms)
+		LoadAssemblies (337ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (56ms)
+			TypeCache.Refresh (43ms)
+				TypeCache.ScanAssembly (34ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (935ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (436ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (39ms)
+			ProcessInitializeOnLoadAttributes (336ms)
+			ProcessInitializeOnLoadMethodAttributes (42ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 15.67 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2862 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (51.1 KB). Loaded Objects now: 3348.
+Memory consumption went from 115.1 MB to 115.0 MB.
+Total: 3.764600 ms (FindLiveObjects: 0.257000 ms CreateObjectMapping: 0.105100 ms MarkObjects: 3.332200 ms  DeleteObjects: 0.069500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Newtonsoft.Json: a784019f7e79cf0f65e748d41d4ceb44 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CFXR_UpgradeCheck.cs: ecbc382cf7f886ae36ac82906454b189 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.459 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.952 seconds
+Domain Reload Profiling: 1409ms
+	BeginReloadAssembly (209ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (198ms)
+		LoadAssemblies (321ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (25ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (14ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (952ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (451ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (342ms)
+			ProcessInitializeOnLoadMethodAttributes (43ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 15.43 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2909 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (51.2 KB). Loaded Objects now: 3399.
+Memory consumption went from 115.9 MB to 115.9 MB.
+Total: 3.564000 ms (FindLiveObjects: 0.284400 ms CreateObjectMapping: 0.123600 ms MarkObjects: 3.084200 ms  DeleteObjects: 0.070800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/ItemWorkspace.cs: eb8688deb1982c5a4a171a99c5442cef -> 
+  custom:scripting/monoscript/fileName/SignUp.cs: 36d67742ec62b7315da059aa5b1bc0ac -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Avatar.cs: 71a2df64d928df7b0b3e094c06dd09fa -> 
+  custom:scripting/monoscript/fileName/Menu.cs: ed9d7ee658fc0cfaa0829bc0ec6f811d -> 
+  custom:scripting/monoscript/fileName/BaseInterface.cs: d69338cdda5b65f5eb733f30ab06f3d0 -> 
+  custom:scripting/monoscript/fileName/Popup.cs: 1ff16832b2314297d937a5b311dfc58f -> 
+  custom:scripting/monoscript/fileName/ColorSpring.cs: 30297ae5235dd660f8c3915215c40305 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/InventoryItem.cs: 6aee97e2960275071db5624e4c9c5347 -> 
+  custom:scripting/monoscript/fileName/CRandom.cs: 4782f7f8005679f4ddfec003c0009674 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/ScaleSpring.cs: b7ec55ea0084123c895019dffada1a89 -> 
+  custom:scripting/monoscript/fileName/Tween.cs: 2b3c5a017bc9b449823d318d14704435 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/DragReceiver.cs: 03e66acd3cbfb14ad5f6c11789bdc540 -> 
+  custom:scripting/monoscript/fileName/PositionSpring.cs: bfb71d5ee5234f71a5af8960c11aed3e -> 
+  custom:scripting/monoscript/fileName/ItemContainer.cs: 77846d70c25a251a541ccd2c65a50124 -> 
+  custom:scripting/monoscript/fileName/TweenBase.cs: ff279e5b186f7891bea7f1b09c01e5c3 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/ItemInfo.cs: 1a5ee1cfd3955f88027eef71c9c66e18 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/ChatExample.cs: e01270f75b35cccb090e310779e5dd55 -> 
+  custom:scripting/monoscript/fileName/SpringDropdown.cs: 7e2b66127424e882a82b054bb24b3b33 -> 
+  custom:scripting/monoscript/fileName/MessageRow.cs: 56c0a90d2949df37cc3e551c55e220f2 -> 
+  custom:scripting/precompiled-assembly-types:Newtonsoft.Json: a784019f7e79cf0f65e748d41d4ceb44 -> 
+  custom:scripting/monoscript/fileName/JsonGeneric.cs: 6b0635bb4e8ccb5ceeaa4274f07adb2f -> 
+  custom:scripting/monoscript/fileName/SimpleDropdown.cs: dbf1f1485a1460b12fdb5c0be9fb9eb0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Item.cs: d49fa7aa33bdad365cadf260f2c83121 -> 
+  custom:scripting/monoscript/fileName/Message.cs: 859962dbae18b4edea53d3efc5a9b38c -> 671a789acb2c7a93d0b620fe02979957
+  custom:scripting/monoscript/fileName/ScrollInventory.cs: 4b7d8e202bd47217f89499335afe6b00 -> 
+  custom:scripting/monoscript/fileName/Inventory.cs: d58939bb62206f1ed83ac8d55cc5035a -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Equipment.cs: 3aacd692931146c4a501564c79a12f4a -> 
+  custom:scripting/monoscript/fileName/Run.cs: e1468432c36ff7ae4a62a950480ebd27 -> 
+  custom:scripting/monoscript/fileName/CFXR_UpgradeCheck.cs: ecbc382cf7f886ae36ac82906454b189 -> 
+  custom:scripting/monoscript/fileName/RotationSpring.cs: e41962e6b98835c185beca8338ccd13e -> 
+  custom:scripting/monoscript/fileName/Dialog.cs: f51fdf0a39f9700b28b2f40685621cd8 -> d20d941f15df54e181f8fbbfe2608e91
+  custom:scripting/monoscript/fileName/WindowAppearance.cs: c0b56cc3e180cb6d3e79c8c7a7c84918 -> 
+  custom:scripting/monoscript/fileName/LocalizationTextAuto.cs: 84d4fb3156331ba4a4375fb1a9900226 -> 
+  custom:scripting/monoscript/fileName/ItemSlot.cs: c7b6d40130a5cb2736cdee47c2f2cc2c -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/ToggleSlider.cs: 747e7f03ff210f690aeb486d0dc3d0d6 -> 
+  custom:scripting/monoscript/fileName/CustomSlider.cs: e01e5dba0422fe53b30b1713e6769997 -> 
+  custom:scripting/monoscript/fileName/Settings.cs: 06334358ae9236f67d91e7fe25c4480e -> 
+  custom:scripting/monoscript/fileName/Rotation.cs: 05fdc79ab4b4ca70fe74b6f0c09c449b -> 
+  custom:scripting/monoscript/fileName/GridSpring.cs: 809c77e80b60de473a3b2f40d6ac3599 -> 
+  custom:scripting/monoscript/fileName/Blackout.cs: 2013c6e176c0be2efe83a1e752b5e277 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 074edfcdc2d3d4fff338253b9b61c816 -> 40fdc7418005b08bce8fa24cb289794e
+  custom:scripting/monoscript/fileName/AES.cs: 34df2ff42e08a5051480297ceee97ceb -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/Extensions.cs: 3b5a91ff96ce2c98c5a0e6a4e3d30340 -> 
+  custom:scripting/monoscript/fileName/PopupSpin.cs: e90ed087e1f3d2b20baedaed17372953 -> 
+  custom:scripting/monoscript/fileName/InventoryExample.cs: 20816032d4f216f4b3ec2e54d48b9a23 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 757121.693463 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Examples/Axe.png
+  artifactKey: Guid(82425bd2fb044c94e8b697ebeb87fbc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Examples/Axe.png using Guid(82425bd2fb044c94e8b697ebeb87fbc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'bb734e00b6326e19f543616ff79dd535') in 0.068500 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Bow.png
+  artifactKey: Guid(d66bf464f31c5fb469a1b4d8d31fa045) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Bow.png using Guid(d66bf464f31c5fb469a1b4d8d31fa045) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '39b54c27fe98bb3cf93bd9d7015aeddf') in 0.009782 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/SimpleUIKit/Resources/CartoonGUIButtons.png
+  artifactKey: Guid(4a2ce9fd3d6a0bb42a46ea4f6d2a954a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/CartoonGUIButtons.png using Guid(4a2ce9fd3d6a0bb42a46ea4f6d2a954a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '92a6f3cce28250d5ac291ca4bc6d82db') in 0.041746 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000174 seconds.
+  path: Assets/SimpleUIKit/Resources/CartoonGUI.psd
+  artifactKey: Guid(d396c72e0d79dc74fb1aa158fb790dae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/CartoonGUI.psd using Guid(d396c72e0d79dc74fb1aa158fb790dae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'f5b50b4782ea6b226bdde9275122a35c') in 0.020307 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Examples/Bow.png
+  artifactKey: Guid(258c87e7c0dd14d4398903cb1e030377) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Examples/Bow.png using Guid(258c87e7c0dd14d4398903cb1e030377) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'e3f09471c08b860d3923fdcc0429bff9') in 0.008840 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 1.496234 seconds.
+  path: Assets/SimpleUIKit/Images/Icons/closeBtn.png
+  artifactKey: Guid(d124d571158cc094f956bf930235ec31) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Icons/closeBtn.png using Guid(d124d571158cc094f956bf930235ec31) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'fc69ae59032561c882de83697e8fce2e') in 0.007634 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.030865 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Empty.png
+  artifactKey: Guid(28f83d71ea6c28b499085210ea78cb72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Empty.png using Guid(28f83d71ea6c28b499085210ea78cb72) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '824d9b24f376fe63728bf4b4ed423c92') in 0.007077 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Examples/Heavy Armor.png
+  artifactKey: Guid(19ba39080a8b0b0418dad84aace69bd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Examples/Heavy Armor.png using Guid(19ba39080a8b0b0418dad84aace69bd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'bb190f1cc84cd43ede25b7f559e345d6') in 0.007690 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Examples/Helmet.png
+  artifactKey: Guid(a33988f346294224fae1703af59982d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Examples/Helmet.png using Guid(a33988f346294224fae1703af59982d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '7399ac466a1b01574dc5dfd99152600d') in 0.008481 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/SimpleUIKit/Resources/FantasyGUIButtons.png
+  artifactKey: Guid(a28cfbafa614cf447982c59463b8aa98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/FantasyGUIButtons.png using Guid(a28cfbafa614cf447982c59463b8aa98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'f80a844e1c372f44b0195b81b61d8e91') in 0.011272 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/France.png
+  artifactKey: Guid(60a3211958bc85d47ada5229bcc057c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/France.png using Guid(60a3211958bc85d47ada5229bcc057c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '441ecf675ed38def9d1364239a80d6d7') in 0.007291 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SimpleUIKit/Images/Icons/Icons.png
+  artifactKey: Guid(93ce79f4af29cbf42ababd8682a4185b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Icons/Icons.png using Guid(93ce79f4af29cbf42ababd8682a4185b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '5376b0a13a29fa25a9793ea265b7c8bf') in 0.054654 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 33
+========================================================================
+Received Import Request.
+  Time since last request: 0.203363 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/indonesia.png
+  artifactKey: Guid(0d7af907f2049c8409d425445cbc35f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/indonesia.png using Guid(0d7af907f2049c8409d425445cbc35f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'c60973482827c8fb148f3c0f23dd9147') in 0.009055 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.011739 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/Japan.png
+  artifactKey: Guid(3d7539838b2363b4da8d388293a31343) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/Japan.png using Guid(3d7539838b2363b4da8d388293a31343) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'e0b983880890c449b5770cfdc733a3fa') in 0.007652 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Key.png
+  artifactKey: Guid(0c269f06c8a97574aa5210f0dda06100) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Key.png using Guid(0c269f06c8a97574aa5210f0dda06100) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'a159480a701f8bd6672a6d46731f7d67') in 0.006005 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/SimpleUIKit/Images/Icons/lockIcon.png
+  artifactKey: Guid(32c93f62c4abf8e4eb0276db4da34135) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Icons/lockIcon.png using Guid(32c93f62c4abf8e4eb0276db4da34135) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '900224b70e01743990aeb9b616b5171c') in 0.006408 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SimpleUIKit/Images/Icons/likeBtn.png
+  artifactKey: Guid(84df237c62bd3d745be27c2ec9f752ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Icons/likeBtn.png using Guid(84df237c62bd3d745be27c2ec9f752ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '27fbda4946b82492cc6c839751d5e11e') in 0.007197 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.024352 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Necklace.png
+  artifactKey: Guid(554faad067c6e4f4bba67621bb69b531) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Necklace.png using Guid(554faad067c6e4f4bba67621bb69b531) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '4e9a7dc6b9fccc5001d56fb562b62c12') in 0.007247 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SimpleUIKit/Resources/PixelArtGUI.psd
+  artifactKey: Guid(f72f44d84b23e0d40844250ca584fe37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/PixelArtGUI.psd using Guid(f72f44d84b23e0d40844250ca584fe37) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'da06d2ecd567058e3db171e3ecdae115') in 0.013055 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/SimpleUIKit/Images/Icons/nextBtn.png
+  artifactKey: Guid(8155763ff5b35ef4b97aaf51456b6d07) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Icons/nextBtn.png using Guid(8155763ff5b35ef4b97aaf51456b6d07) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'd98573191dd135a1dc07504edf77926c') in 0.007093 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.187568 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/poland.png
+  artifactKey: Guid(2dae767116340b7408d2244817079adc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/poland.png using Guid(2dae767116340b7408d2244817079adc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'c1f655548b01986ac27236d8c60c0ad8') in 0.007883 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.011666 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Ring.png
+  artifactKey: Guid(991086f4d9b92b9478ed65e8655e7dba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Ring.png using Guid(991086f4d9b92b9478ed65e8655e7dba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '1e4be70059af064b4559da44f61e7fdc') in 0.007566 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Scroll.png
+  artifactKey: Guid(4213460eaef16e146b835034b99f8319) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Scroll.png using Guid(4213460eaef16e146b835034b99f8319) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '345d5dd966f4a6c80a1963d389440f07') in 0.006209 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/romania.png
+  artifactKey: Guid(3664d4a422b1df54ebedb4097543e867) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/romania.png using Guid(3664d4a422b1df54ebedb4097543e867) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '52b6abd22fbd9733fda277c16c332d9e') in 0.006837 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.011810 seconds.
+  path: Assets/SimpleUIKit/Images/Icons/settingsBtn.png
+  artifactKey: Guid(d31465dff59e6044c9b817f0633ebda7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Icons/settingsBtn.png using Guid(d31465dff59e6044c9b817f0633ebda7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '5665cb5f2b874690f43b3052b8fcb467') in 0.008171 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.009992 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Examples/Shield.png
+  artifactKey: Guid(45a13f436952a9a43b5e33a6363fda66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Examples/Shield.png using Guid(45a13f436952a9a43b5e33a6363fda66) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '76db22bb899d3b668847b923539c7c43') in 0.008815 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Examples/Sword.png
+  artifactKey: Guid(5d2e44e451c8cf24b99ef4c919532a75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Examples/Sword.png using Guid(5d2e44e451c8cf24b99ef4c919532a75) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '27b9d694f6f8721d98e4dc05159f3933') in 0.008767 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/portugal.png
+  artifactKey: Guid(891adc63dac820b41b2f7c5cb5f37f14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/portugal.png using Guid(891adc63dac820b41b2f7c5cb5f37f14) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: 'b7d369a3843498491f7292cc51e44c76') in 0.008067 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/SimpleUIKit/Resources/FantasyGUI.png
+  artifactKey: Guid(80a9e032ac955e4478069ac5d33defd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/FantasyGUI.png using Guid(80a9e032ac955e4478069ac5d33defd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '091bd3e1194b674dc79da27eff5d795a') in 0.121020 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 35
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SimpleUIKit/Resources/CartoonGUI.png
+  artifactKey: Guid(1905462b118702841b3a225b75006efc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/CartoonGUI.png using Guid(1905462b118702841b3a225b75006efc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '1fe1824916af8ac1522aade1785ba5f7') in 0.101332 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/united-kingdom.png
+  artifactKey: Guid(890ea3a959a64cf48a245178d1ea8e2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/united-kingdom.png using Guid(890ea3a959a64cf48a245178d1ea8e2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '5e146e59d4b8b5baf7de2f2916d6d628') in 0.008136 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SimpleUIKit/Images/Flags/USA.png
+  artifactKey: Guid(50c81af37aa9dfe4c8a775e485292dc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/Flags/USA.png using Guid(50c81af37aa9dfe4c8a775e485292dc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '52799bc05eaf79484e13562dca3485c7') in 0.006926 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/SimpleUIKit/Resources/PixelArtGUI.png
+  artifactKey: Guid(662520ab191620849af711a61cb4153d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Resources/PixelArtGUI.png using Guid(662520ab191620849af711a61cb4153d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '9d5cd519054f653c65e9f46ef0205423') in 0.103552 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 35
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/SimpleUIKit/Images/ItemIcons/Sword.png
+  artifactKey: Guid(14c69e81874814b4d9e8c8cec1fd35e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleUIKit/Images/ItemIcons/Sword.png using Guid(14c69e81874814b4d9e8c8cec1fd35e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ -> (artifact id: '29c990cb8dfdc44aeb03989e8f398e8b') in 0.006651 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: �����߳��˳���Ӧ�ó�����������ֹ I/O ������
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
