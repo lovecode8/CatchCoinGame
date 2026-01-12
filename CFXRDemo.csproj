@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{7701069C-9301-231D-7483-B0F535A9A6CA}</ProjectGuid>
+    <ProjectGuid>{FC3A5DE6-D0F2-5ED2-7946-A95EE0E8A553}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>CFXRDemo</AssemblyName>
@@ -947,11 +947,11 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="CFXRRuntime.csproj">
-      <Project>{0C8F9998-CC58-7FAF-0917-13B6FDD70A87}</Project>
+      <Project>{60F98B34-1732-B055-2D02-A743C36FDA38}</Project>
       <Name>CFXRRuntime</Name>
     </ProjectReference>
     <ProjectReference Include="KinoBloom.Runtime.csproj">
-      <Project>{926F8E6C-0C6D-9417-2A97-3A0AC1EC05CA}</Project>
+      <Project>{BEB91DEC-B989-48CF-B2FA-0DE197049193}</Project>
       <Name>KinoBloom.Runtime</Name>
     </ProjectReference>
   </ItemGroup>

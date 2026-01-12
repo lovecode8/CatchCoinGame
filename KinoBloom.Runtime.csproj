@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{926F8E6C-0C6D-9417-2A97-3A0AC1EC05CA}</ProjectGuid>
+    <ProjectGuid>{BEB91DEC-B989-48CF-B2FA-0DE197049193}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>KinoBloom.Runtime</AssemblyName>

@@ -292,7 +292,7 @@ GameObject:
   - component: {fileID: 26718797}
   - component: {fileID: 26718799}
   - component: {fileID: 26718798}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1345,7 +1345,7 @@ GameObject:
   - component: {fileID: 192504654}
   - component: {fileID: 192504656}
   - component: {fileID: 192504655}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3027,7 +3027,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &376245516
 Rigidbody:
@@ -3071,7 +3070,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -3412,7 +3411,7 @@ GameObject:
   - component: {fileID: 435113454}
   - component: {fileID: 435113456}
   - component: {fileID: 435113455}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4499,6 +4498,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   winPanel: {fileID: 1254977000}
+  _coinText: {fileID: 2084577919}
 --- !u!82 &498525231
 AudioSource:
   m_ObjectHideFlags: 0
@@ -5436,7 +5436,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 602463761}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: win
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5860,7 +5860,7 @@ GameObject:
   - component: {fileID: 632875637}
   - component: {fileID: 632875636}
   - component: {fileID: 632875635}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Button (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6708,7 +6708,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &677663181
 Rigidbody:
@@ -7211,7 +7210,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &690203681
 Rigidbody:
@@ -7624,7 +7622,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &698336519
 Rigidbody:
@@ -8265,7 +8262,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &725277533
 Rigidbody:
@@ -9545,7 +9541,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &846901344
 Rigidbody:
@@ -10041,7 +10036,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &855246184
 Rigidbody:
@@ -11162,7 +11156,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &996457481
 Rigidbody:
@@ -13096,7 +13089,7 @@ GameObject:
   - component: {fileID: 1254977004}
   - component: {fileID: 1254977003}
   - component: {fileID: 1254977002}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: XR Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13656,7 +13649,7 @@ GameObject:
   - component: {fileID: 1342739065}
   - component: {fileID: 1342739064}
   - component: {fileID: 1342739063}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14537,7 +14530,7 @@ GameObject:
   - component: {fileID: 1572434131}
   - component: {fileID: 1572434133}
   - component: {fileID: 1572434132}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15875,7 +15868,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &1717050213
 Rigidbody:
@@ -16480,7 +16472,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!82 &1762247265
 AudioSource:
@@ -17332,7 +17323,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &1782908662
 Rigidbody:
@@ -18718,7 +18708,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95deb251a792cb5449deed99d8127bf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coinCountText: {fileID: 2084577919}
   rotationSpeed: 50
 --- !u!54 &1872983898
 Rigidbody:
@@ -24693,7 +24682,7 @@ Transform:
   m_GameObject: {fileID: 9014170785502690982}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.24, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -24712,13 +24701,35 @@ GameObject:
   - component: {fileID: 9014170785502690976}
   - component: {fileID: 9014170785502690978}
   - component: {fileID: 3127728407058736452}
-  m_Layer: 0
+  - component: {fileID: 9014170785502690983}
+  m_Layer: 3
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!65 &9014170785502690983
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9014170785502690982}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 1.5, z: 2}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &9032954040238779739
 MonoBehaviour:
   m_ObjectHideFlags: 0

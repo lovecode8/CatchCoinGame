@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{068F1522-D2EE-997D-942A-8F2F98CDD72A}</ProjectGuid>
+    <ProjectGuid>{236727A7-5C0F-4C39-5DE0-25636592B45D}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>ToonyColorsPro.Demo.Editor</AssemblyName>
@@ -970,7 +970,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="KinoBloom.Runtime.csproj">
-      <Project>{926F8E6C-0C6D-9417-2A97-3A0AC1EC05CA}</Project>
+      <Project>{BEB91DEC-B989-48CF-B2FA-0DE197049193}</Project>
       <Name>KinoBloom.Runtime</Name>
     </ProjectReference>
   </ItemGroup>

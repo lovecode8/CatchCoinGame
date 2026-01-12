@@ -5,30 +5,25 @@ using System.Collections;
 
 public class Coin: MonoBehaviour
 {
-    public Text coinCountText; // ������ʾ���ռ��Ľ���������ı�
-    public float rotationSpeed = 50f; // ��ת�ٶ�
-    public static int coinCount = 0; // ���ռ��Ľ������
+    public float rotationSpeed = 50f; // 旋转速度
 
     void Update()
     {
-        // ������ת
         transform.Rotate(Vector3.forward * rotationSpeed * Time.deltaTime);
     }
 
-    // �����ץȡ�����ʱ����
-    public void OnGrabbed()
+    private void OnTriggerEnter(Collider other)
     {
-        // �������ٽ�ҵ�Э��
-        StartCoroutine(DestroyCoin());
-        GetComponent<AudioSource>().Play(); // ������Ч
+        if(other.gameObject.name == "Main Camera")
+        {
+            StartCoroutine(GetCoin());
+        }
     }
 
-    // ���ٽ�Ҳ����½�������ı�
-    private IEnumerator DestroyCoin()
+    private IEnumerator GetCoin()
     {
-        yield return new WaitForSeconds(1f);  // �ȴ�ָ����ʱ��       
-        Destroy(gameObject); // ���ٽ��    
-        coinCount++; // �������ռ��Ľ������
-        coinCountText.text = "���: " + coinCount; // ������ʾ�Ľ�������ı�
+        yield return new WaitForSeconds(1f);
+        Destroy(gameObject);
+        GameManager.Instance.AddCoin();
     }
 }
