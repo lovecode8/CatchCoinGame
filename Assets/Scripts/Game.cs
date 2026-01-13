@@ -31,7 +31,7 @@ public class GameManager : MonoBehaviour
         coinCount++;
         _coinText.text = $"抓取数量：{coinCount}";
 
-        if(coinCount >= 1)
+        if(coinCount >= 10)
         {
             winPanel.SetActive(true);
         }
